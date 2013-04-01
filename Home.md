@@ -1,5 +1,3 @@
-# Hackspace Management System
-
 The Hackspace Management System (HMS) takes all the tedium out of running a Hackspace (or Hackerspace, Makerspace, HackLab, etc).
 
 The current version handles member registration:

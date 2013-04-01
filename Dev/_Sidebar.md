@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Development]]
-** [[Setting Up|Setting up a Development Environment]]
+    * [[Setting Up|Setting up a Development Environment]]

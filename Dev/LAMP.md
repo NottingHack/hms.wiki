@@ -19,7 +19,7 @@ Install the following packages:
 * mysql-server
 * phpmyadmin
 
-*Need instructions for installing KRB5 extension*
+*__TODO:__ Need instructions for installing KRB5 extension*
 
 Your webroot will be at:
 
@@ -56,12 +56,12 @@ Open [[http://localhost/info.php]] again, and you should see mod_rewrite in the 
 
 In a terminal:
 
-`cd /etc/apache2/sites-enabled`
+`cd /etc/apache2/sites-enabled`  
 `ls`
 
 The only file in here should be `000-default` (which is actually a symbolic link).  Open this in your favourite editor (or vi, if you're into that sort of thing).
 
-We want to all `.htaccess` files in the hms directory.  Insert a new directory section after the `/var/www` one:
+We want to allow `.htaccess` files in the hms directory.  Insert a new directory section after the `/var/www` one:
 
 ```xml
 <Directory /var/www/hms/>

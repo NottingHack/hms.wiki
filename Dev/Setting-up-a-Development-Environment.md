@@ -13,22 +13,22 @@ Setting up the HMS development environment is not that straight-forward at this 
 Required:
 
 * Web Server, we recommend Apache2
-** Must have mod_rewrite (or equivalent) enabled
-** Must allow .htaccess files
+    * Must have mod_rewrite (or equivalent) enabled
+    * Must allow .htaccess files
 * PHP 5.3 or above with extensions:
-** curl
-** dom
-** hash
-** json
-** krb5
-** libxml
-** mbstring
-** mhash
-** MySQLi
-** PDO
-** pdo_mysql
+    * curl
+    * dom
+    * hash
+    * json
+    * krb5
+    * libxml
+    * mbstring
+    * mhash
+    * MySQLi
+    * PDO
+    * pdo_mysql
 * PEAR
-** PHPUnit
+    * PHPUnit
 * MySQL 4 or above
 
 For more information on how to set this up, see [[LAMP]]
@@ -71,13 +71,13 @@ Save this file into your dev directory.
 You will need to open the file and change:
 
 * Database settings
-** Both default and test
+    * Both default and test
 * Email settings - this is a SMTP server to use for testing.  To use your gmail account:
-** From Address - Your Gmail address
-** Host - ssl://smtp.gmail.com
-** Port - 465
-** Username - Your Gmail address
-** Password - Your Gmail password (this file will not be saved to the repo, it will only ever be on your local machine.)
+    * From Address - Your Gmail address
+    * Host - ssl://smtp.gmail.com
+    * Port - 465
+    * Username - Your Gmail address
+    * Password - Your Gmail password (this file will not be saved to the repo, it will only ever be on your local machine.)
 
 ### Setup
 

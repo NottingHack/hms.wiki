@@ -31,7 +31,7 @@ Required:
     * PHPUnit
 * MySQL 4 or above
 
-For more information on how to set this up, see [[LAMP]] and [[Anything]].
+For more information on how to set this up, see [[LAMP]] and [[Tests]].
 
 ## Configure MySQL
 

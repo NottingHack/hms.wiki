@@ -10,7 +10,11 @@ Membership signup process complete
 ## Version 0.3 - Multiple Developers
 **Completed dd/mm/yyyy**
 
+### Main changes
 Code refactor
+
+### Issues to fix:
+* #24
 
 ## Version 0.4 - Bouncer
 

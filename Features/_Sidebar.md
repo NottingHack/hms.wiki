@@ -2,4 +2,4 @@
 * [[Development]]
 * [[Features & Roadmap|Features]]
     * [[Roadmap]]
-    * [[Feature Requests]]
+    * [[Feature Plans]]

@@ -1,0 +1,38 @@
+HMS is currently in a pre 1.0 state.  Releases will be stable enough to use in a production environment, but will probably not be feature complete.
+
+Our roadmap to version 1.0 is below.  Discussion takes place through the issues, and these will be linked to below as appropriate.
+
+## Version 0.2 - The Lifesaver
+**Completed dd/mm/yyyy**
+
+Membership signup process complete
+
+## Version 0.3 - Multiple Developers
+**Completed dd/mm/yyyy**
+
+### Main changes
+Code refactor
+
+### Issues to fix:
+* #24
+
+## Version 0.4 - Bouncer
+
+RFID card handling
+
+## Version 0.5 - The Money
+
+* Upload CSV
+* Tag and categorise transactions
+* Keep permanent record of transactions across multiple accounts
+* Allow manual entry of transactions (petty cash)
+* Handle disabling of members due to non payment
+
+## Version 0.6 - It's all about the Members
+
+Overhaul of member profile area - human focused
+
+## Version 0.7 - Pledge
+
+
+

@@ -56,7 +56,7 @@ You may need to `sudo` this command
 
 ## Set the Directory Permissions
 
-The following directories will need to be writable by the web server:
+The following directories will need to be writable by the web server (note that this is done for you if you use the default options on the Setup step below):
 
 * /app/tmp
 
@@ -83,6 +83,6 @@ You will need to open the file and change:
 
 In your web browser, open [[http://localhost/hms/dev/setup.html]], assuming that your web server is listening on localhost and hms is in a directory called hms in your webroot.
 
-Fill in your details for the admin user and click "Go".  The script will setup the confid files, databases and admin user.
+Fill in your details for the admin user and click "Go".  The script will setup the config files, databases and admin user.
 
 You can now go to [[http://localhost/hms/]] and login!  In debug mode, you can use any password for the handle you provided in the setup to log in.

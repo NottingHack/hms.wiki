@@ -3,12 +3,12 @@ HMS is currently in a pre 1.0 state.  Releases will be stable enough to use in a
 Our roadmap to version 1.0 is below.  Discussion takes place through the issues, and these will be linked to below as appropriate.
 
 ## Version 0.2 - The Lifesaver
-**Completed dd/mm/yyyy**
+**Completed 04/12/2012**
 
 Membership signup process complete
 
 ## Version 0.3 - Multiple Developers
-**Completed dd/mm/yyyy**
+**Completed 20/04/2013**
 
 ### Main changes
 Code refactor

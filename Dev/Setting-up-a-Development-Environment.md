@@ -81,7 +81,7 @@ You will need to open the file and change:
 
 ### Setup
 
-In your web browser, open [[http://localhost/hms/dev/setup.html]], assuming that your web server is listening on localhost and hms is in a directory called hms in your webroot.
+In your web browser, open [[http://localhost/hms/dev/setup/setup.html]], assuming that your web server is listening on localhost and hms is in a directory called hms in your webroot.
 
 Fill in your details for the admin user and click "Go".  The script will setup the config files, databases and admin user.
 

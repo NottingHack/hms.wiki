@@ -20,6 +20,12 @@ Code refactor
 
 RFID card handling
 
+* RFID card friendly name
+* Show cards on member view page
+* Add ability to reactivate registration PIN - up to 3 cards at any time
+* Ability to deactivate card
+* Change DB so members can only have one PIN
+
 ## Version 0.5 - The Money
 
 * Upload CSV
@@ -27,6 +33,10 @@ RFID card handling
 * Keep permanent record of transactions across multiple accounts
 * Allow manual entry of transactions (petty cash)
 * Handle disabling of members due to non payment
+* 'Cash' account
+* Report generator that maps tags to account categories
+* Monthly reports for members meetings
+* Accounts reports
 
 ## Version 0.6 - It's all about the Members
 

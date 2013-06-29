@@ -22,7 +22,7 @@ RFID card handling
 
 * RFID card friendly name
 * Show cards on member view page
-* Add ability to reactivate registration PIN - up to 3 cards at any time
+* Add ability to reactivate registration PIN - up to 2 cards at any time
 * Ability to deactivate card
 * Change DB so members can only have one PIN
 

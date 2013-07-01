@@ -72,3 +72,4 @@ We want to allow `.htaccess` files in the hms directory.  Insert a new directory
     AllowOverride All
 </Directory>
 ```
+It's important to tell apache to reload the config for these setting to take effect `sudo service apache2 reload`

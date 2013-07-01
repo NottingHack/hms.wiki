@@ -2,11 +2,11 @@ HMS includes a number of tests to help you check that the code you are writing i
 
 ## Installation
 
-First install PEAR.  On Ubuntu, this is as easy as installing the `php-pear` package.  Then at the command line, run
+First install PEAR.  On Ubuntu, this is as easy as installing the `php-pear` package.  Then at the command line, run:
 
-`pear upgrade PEAR`
-`pear config-set auto_discover 1`
-`pear install pear.phpunit.de/PHPUnit`
+1. `pear upgrade PEAR`
+2. `pear config-set auto_discover 1`
+3. `pear install pear.phpunit.de/PHPUnit` (this may take a minute or two)
 
 You may need to `sudo` each of those commands.
 

@@ -39,16 +39,19 @@ This will help you later!
 
 Navigate to [[http://localhost/info.php]].  In the *apache2handler* section, you will see a *Loaded Modules* section - mod_rewrite is probably not in there.
 
-Mod_rewrite is installed by default with apache2, but isn't enabled.  Open a terminal:
+Mod_rewrite is installed by default with apache2, but isn't enabled. Open a terminal:
 
-`cd /etc/apache2/mods-available`  
-`ls`
+1. `a2enmod rewrite`
+2. `sudo service apache2 restart`
 
-You should see `rewrite.load` in the file listing.  We now need to create a symbolic link to this in the mods-enabled directory.
+If the `a2enmod` command isn't available then the steps below will do the same thing:
 
-`cd ../mods-enabled`  
-`sudo ln -s ../mods-available/rewrite.load rewrite.load`  
-`sudo service apache2 restart`
+1. `cd /etc/apache2/mods-available`  
+2. `ls`
+3. You should see `rewrite.load` in the file listing.  We now need to create a symbolic link to this in the mods-enabled directory.
+4. `cd ../mods-enabled`  
+5. `sudo ln -s ../mods-available/rewrite.load rewrite.load`  
+6. `sudo service apache2 restart`
 
 Open [[http://localhost/info.php]] again, and you should see mod_rewrite in the *apache2handler* section.
 

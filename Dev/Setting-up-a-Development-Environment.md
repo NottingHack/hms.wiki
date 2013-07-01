@@ -45,8 +45,10 @@ Clone the repository wherever you like, and create a link to it in the webroot.
 
 ### Linux
 
-Navigate to the webroot (often `/var/www`) and run  
-`ln -s /path/to/hms hms`
+1. Install git (if not already installed) `apt-get install git`
+2. Clone the repository `git clone https://github.com/NottingHack/hms.git`
+3. Navigate to the webroot (often `/var/www`)
+4. Create a symbolic link `ln -s /path/to/hms hms`
 
 You may need to `sudo` this command
 

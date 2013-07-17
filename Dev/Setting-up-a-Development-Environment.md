@@ -15,7 +15,7 @@ Required:
 * Web Server, we recommend Apache2
     * Must have mod_rewrite (or equivalent) enabled
     * Must allow .htaccess files
-* PHP 5.3 or above with extensions:
+* PHP 5.4 or above with extensions:
     * curl
     * dom
     * hash

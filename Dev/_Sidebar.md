@@ -2,5 +2,6 @@
 * [[Development]]
     * [[Setting Up|Setting up a Development Environment]]
     * [[Tests]]
+    * [[Style Guidelines]]
     * [[Commenting]]
 * [[Features & Roadmap|Features]]

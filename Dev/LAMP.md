@@ -1,5 +1,3 @@
-# Web Server, PHP and MySQL
-
 You've probably already heard of LAMP (Linux, Apache, MySQL and PHP) - there are packages available for all major operating systems [[AMP|http://en.wikipedia.org/wiki/List_of_AMP_packages]].
 
 However you do it, you will need a web server running PHP (5.3 or above) with MySQL (4 or above) installed alongside.  We recommend Apache2 as your web server.

@@ -1,5 +1,3 @@
-# Setting Up The HMS Development Environment
-
 Setting up the HMS development environment is not that straight-forward at this point, you will need to:
 
 * Set up a local web server with PHP and MySQL

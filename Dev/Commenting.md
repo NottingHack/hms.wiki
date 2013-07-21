@@ -1,5 +1,3 @@
-# Commenting
-
 We use Doxygen to parse comments within the system.
 
 Comments should follow these rules:

@@ -42,7 +42,9 @@ RFID card handling
 
 ### Version 0.6 - It's all about the Members
 
-Overhaul of member profile area - human focused
+* Full UI frontend overview
+* Better backend seperation of presentation
+* Sass for CSS?
 
 ### Version 0.7 - Pledge
 

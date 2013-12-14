@@ -1,26 +1,3 @@
-The developers don't subscribe to the various code style holy wars - we all use various styles and some of us even use different styles at different times!
+All PHP/view code should follow the [CakePHP coding standards](http://book.cakephp.org/2.0/en/contributing/cakephp-coding-conventions.html) this can be checked using the [PHP Code Sniffer](http://pear.php.net/package/PHP_CodeSniffer/redirected) and the [CakePHP CodeSniffer ruleset](https://github.com/cakephp/cakephp-codesniffer).
 
-That said, we do agree that having a consistent style across the project is a good thing, so below are the guidelines for formatting code you are contributing to this project.
-
-## Indentation
-
-Code blocks (if, for, foreach, etc) in files other than views should always use braces.  Braces should be on a newline.
-
-e.g.
-
-    if (expression)
-    {
-        // Do something fun
-    }
-    elseif
-    {
-        // Do something else
-    }
-
-In a view, you can also use PHP's alternate syntax:
-
-    foreach (array as variable):
-        // Do something
-    endforeach;
-
-This allows easier and more readable inclusion of HTML within your block.  By preference, use the first form, unless you need to include HTML in your block.
+Since PHP CodeSniffer will also point out some non-optimal code (using count() in a loop etc.) it is recommended to run it before each commit.

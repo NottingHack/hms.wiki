@@ -1,4 +1,4 @@
-We use [phpDocumentor](http://www.phpdoc.org/) to parse comments within the system and generate automatic documentation.
+We use [phpDocumentor](http://www.phpdoc.org/) to parse comments within the system and generate [automatic documentation](http://nottinghack.github.io/hms/).
 
 Comments should follow these the rules outlined on the [phpDocumentor site](http://www.phpdoc.org/docs/latest/guides/index.html)
 

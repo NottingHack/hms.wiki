@@ -1,1 +1,1 @@
-Development home
+The current focus of the development effort is to finish off the membership features, reduce technical debt, and start work on expanding HMS to do more stuff with bank statements. See [[Features]] and [[Roadmap]]

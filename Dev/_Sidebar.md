@@ -4,5 +4,5 @@
     * [[Tests]]
     * [[Style Guidelines]]
     * [[Commenting]]
-* [[Features|Features]]
+* [[Features]]
 * [[Roadmap]]

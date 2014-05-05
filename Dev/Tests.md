@@ -1,26 +1,18 @@
-HMS includes a number of tests to help you check that the code you are writing is not introducing errors into the system.  To run the test your will need to install PHPUnit.
-
-## Installation
-
-First install PEAR.  On Ubuntu, this is as easy as installing the `php-pear` package.  Then at the command line, run:
-
-1. `pear upgrade PEAR`
-2. `pear config-set auto_discover 1`
-3. `pear install pear.phpunit.de/PHPUnit` (this may take a minute or two)
-
-You may need to `sudo` each of those commands.
-
-Now you need to check that PHPUnit is in the PHP include_path.  Browse to your info.php file, and check that your PHPUnit path is in the include_path.  If not, you will need to edit your php.ini
+HMS includes a number of tests to help you check that the code you are writing is not introducing errors into the system.  To run the test your will need to install PHPUnit and Behat, the easiest way to do this is through [Composer](https://getcomposer.org/).
 
 ### Check your installation
 
 Navigate to [[http://localhost/hms/test.php]], you should see a list of test-suites.
 
-## Running the Tests
+## Running the PHPUnit Tests
 
 Each item in the list represents a suite of tests, (as-in, each item represents one file in the app/Test/Case folder) clicking on any one of them will run all the tests that file specifies and report the results, on that results screen it should also give you the option to run the tests again whilst checking for code coverage.
 
 The special case test is the 'AllTests' one, which runs everything (and will take a while) it's a good idea to run this before you commit to make sure you've not broken anything else with your changes.
+
+## Running the Acceptance Tests
+
+The acceptance tests use the Behat framework, and can be run by running the following command in your hms directory `bin\behat`. It is important to back-up your app\Config directory before running the tests, as the tests will alter files in this dir (the tests will attempt to return the Config files back to their initial state but encountering certain errors will prevent this).
 
 ## Making New Tests
 

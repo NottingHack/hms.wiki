@@ -3,6 +3,7 @@ Setting up the HMS development environment is not that straight-forward at this 
 * Set up a local web server with PHP and MySQL
 * Configure MySQL
 * Obtain the code
+* Install the dependencies
 * Set the directory permissons
 * Obtain settings file and run config
 
@@ -25,9 +26,8 @@ Required:
     * MySQLi
     * PDO
     * pdo_mysql
-* PEAR
-    * PHPUnit
 * MySQL 4 or above
+* XDebug
 
 For more information on how to set this up, see [[LAMP]] and [[Tests]].
 
@@ -53,6 +53,10 @@ You may need to `sudo` this command
 ### Mac
 
 ### Windows
+
+## Install the dependencies
+
+We use [Composer](https://getcomposer.org/) to manage our dependencies, you should just be able to run `composer install` to fetch and install all the required dependencies
 
 ## Set the Directory Permissions
 
@@ -81,7 +85,7 @@ You will need to open the file and change:
 
 ### Setup
 
-In your web browser, open [[http://localhost/hms/dev/setup/setup.html]], assuming that your web server is listening on localhost and hms is in a directory called hms in your webroot.
+In your web browser, open [[http://localhost/hms/dev/setup/Web/]], assuming that your web server is listening on localhost and hms is in a directory called hms in your webroot.
 
 Fill in your details for the admin user and click "Go".  The script will setup the config files, databases and admin user.
 

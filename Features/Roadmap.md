@@ -51,6 +51,3 @@ RFID card handling
 ## Version 2.0 - Hackspace Agnostic
 
 Decide what functionality is *Core* and what will be *Modules*.  Move modules out of main code base into plugins and build hooks and a framework for plugins to inject functionality into core pages/
-
-<div class="interstate-embed" data-type="roadmap" data-id="53cd0b8b831b90ef220012ef" data-theme="lima" data-expanded="true"></div>
-<script src="//api.interstateapp.com/v2/api.js" type="text/javascript"></script>

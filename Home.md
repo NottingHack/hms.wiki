@@ -11,3 +11,7 @@ Also in this version, a "red telephone" to contact all members simultaneously - 
 ## Installation
 
 At the moment, HMS is in active development by members of [[Nottingham Hackspace|http://www.nottinghack.org.uk]] and doesn't really have an easy installation.  Feel free to fork the repo and follow the [[Setting up a Development Environment]] instructions
+
+## ToDo
+
+[[ToDo]]

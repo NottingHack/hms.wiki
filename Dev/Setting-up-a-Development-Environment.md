@@ -1,3 +1,23 @@
+
+Recently we have move the development environment to Vagrant
+
+Quick setup
+Install the following
+*VirtualBox https://www.virtualbox.org
+*Vagrant https://www.vagrantup.com
+*git
+
+
+    $ git clone https://github.com/NottingHack/hms.git
+    $ cd hms
+    $ vagrant up
+
+Got to http://localhost:8080/ to see HMS running
+
+
+Old instructions below
+***
+
 Setting up the HMS development environment is not that straight-forward at this point, you will need to:
 
 * Set up a local web server with PHP and MySQL

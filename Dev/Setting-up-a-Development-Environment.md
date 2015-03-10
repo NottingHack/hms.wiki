@@ -1,11 +1,12 @@
 
-Recently we have move the development environment to Vagrant
+Recently we have moved the development environment to Vagrant
 
 Quick setup
+
 Install the following
-*VirtualBox https://www.virtualbox.org
-*Vagrant https://www.vagrantup.com
-*git
+* VirtualBox https://www.virtualbox.org
+* Vagrant https://www.vagrantup.com
+* git
 
 
     $ git clone https://github.com/NottingHack/hms.git
